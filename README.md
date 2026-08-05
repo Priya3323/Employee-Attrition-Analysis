@@ -104,3 +104,6 @@ Employee-Attrition-Analysis/
 ## Conclusion
 
 This project demonstrates how Excel can be used to transform employee data into an interactive dashboard that supports data-driven decision-making. The analysis highlights important employee attrition patterns and provides actionable recommendations to support employee retention.
+### Dashboard Preview
+
+![Employee Attrition Dashboard](dashboard.png)
